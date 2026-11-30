@@ -1,10 +1,6 @@
 name: Atualizar Preços de Cervejas
 
 on:
-  schedule:
-    # A cada hora cheia das 05:00 às 01:00 BRT (08:00 às 04:00 UTC)
-    - cron: '0 8-23 * * *'
-    - cron: '0 0-4 * * *'
   workflow_dispatch:
 
 permissions:
