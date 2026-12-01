@@ -1,70 +1,7 @@
 {
-  "generated_at": "2026-11-30T20:00:48-03:00",
-  "total_items": 177,
+  "generated_at": "2026-11-30T21:00:50-03:00",
+  "total_items": 137,
   "items": [
-    {
-      "id": "5c6a130d035a",
-      "group_id": "bitburger-premium-pils",
-      "group_name": "Bitburger Premium Pils",
-      "brewery": "Bitburger",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Bitburger Premium Pils Alkoholfrei 330ml",
-      "price": 8.7,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 26.36,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-bitburger-premium-pils-alkoholfrei-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_bitburger_premium_pils_alkoholfrei_33_1_20261122204602_c88eaf2b0fb9.jpg",
-      "historical_min": 8.7,
-      "group_min_ppl": 26.36,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "6e7471b323dc",
-      "group_id": "hacker-pschorr-hefe-weisse",
-      "group_name": "Hacker-Pschorr Hefe Weisse",
-      "brewery": "Hacker-Pschorr",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Hacker Pschorr Weissbier 500ml",
-      "price": 13.95,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 27.9,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-hacker-pschorr-weissbier-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_hacker_pschoor_weissbier_500ml_1_20251118153153_b0af72c6b6bc.jpg",
-      "historical_min": 13.95,
-      "group_min_ppl": 27.9,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "873a099098cb",
-      "group_id": "bitburger-premium-pils",
-      "group_name": "Bitburger Premium Pils",
-      "brewery": "Bitburger",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Bitburger Premium Pils 5000ml (Barril 5 Litros)",
-      "price": 155.0,
-      "volume_ml": 5000,
-      "quantity": 1,
-      "price_per_liter": 31.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-bitburger-premium-pils-5000ml-barrilete",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alema_bitburger_premium_pils_5000ml_barrilete_63597_1_fe50a9bb1ce7c447909cef09f5fdb3c6.jpg",
-      "historical_min": 155.0,
-      "group_min_ppl": 31.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
     {
       "id": "d6e89fdbddf4",
       "group_id": "hacker-pschorr-munchner-gold",
@@ -84,7 +21,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "5c9f21b8b389",
@@ -105,28 +42,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "a0c81549e2a0",
-      "group_id": "paulaner-hefe-weissbier",
-      "group_name": "Paulaner Hefe-Weissbier",
-      "brewery": "Paulaner",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Paulaner Weissbier 5000ml (Barril 5 Litros)",
-      "price": 167.0,
-      "volume_ml": 5000,
-      "quantity": 1,
-      "price_per_liter": 33.4,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-paulaner-weissbier-5000ml-barril-5-litros",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_paulaner_weissbier_5000ml_barril_5_li_1_20261114124931_d5c08788a3b9.jpg",
-      "historical_min": 167.0,
-      "group_min_ppl": 33.4,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e6ff38413326",
@@ -147,7 +63,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3034d5726231",
@@ -168,7 +84,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "562ce8cc9582",
@@ -189,7 +105,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "092a422d8d1c",
@@ -210,7 +126,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "8a230945ef96",
@@ -231,7 +147,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "8fe72ed8fe81",
@@ -252,28 +168,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "f2a0a05614f7",
-      "group_id": "bitburger-premium-pils",
-      "group_name": "Bitburger Premium Pils",
-      "brewery": "Bitburger",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Bitburger Premium Pils 500ml",
-      "price": 17.0,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 34.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-bitburger-premium-pils-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_bitburger_premium_pils_500ml_1_20260703181008_17ba724f75f9.jpg",
-      "historical_min": 17.0,
-      "group_min_ppl": 34.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "465629787f72",
@@ -294,7 +189,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "fbf0f5ecb3a2",
@@ -315,7 +210,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "444d6db8f1e0",
@@ -336,7 +231,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "fc16b343da54",
@@ -357,7 +252,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "573ce6b04f05",
@@ -378,7 +273,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f1f44b543c51",
@@ -399,7 +294,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "18913fd3efdb",
@@ -420,7 +315,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "802ede82e660",
@@ -441,7 +336,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "1f5b182df455",
@@ -462,154 +357,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "e4affb34ac33",
-      "group_id": "paulaner-lemon-radler",
-      "group_name": "Paulaner Lemon Radler",
-      "brewery": "Paulaner",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Paulaner Lemon Radler 500ml",
-      "price": 19.9,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 39.8,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-paulaner-lemon-radler-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_paulaner_lemon_radler_500ml_1_20260805163835_8630b6ca1680.jpg",
-      "historical_min": 19.7,
-      "group_min_ppl": 39.8,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "bcefbafe261e",
-      "group_id": "paulaner-oktoberfest-bier",
-      "group_name": "Paulaner Oktoberfest Bier",
-      "brewery": "Paulaner",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Paulaner Oktoberfest Bier 5000ml (Barril 5 Litros)",
-      "price": 199.0,
-      "volume_ml": 5000,
-      "quantity": 1,
-      "price_per_liter": 39.8,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-alema-/cerveja-alema-paulaner-oktoberfest-bier-5000ml-barril-5-litros",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_paulaner_oktoberfest_bier_5000ml_barr_1_20261126115246_532c88a7f61c.jpg",
-      "historical_min": 199.0,
-      "group_min_ppl": 39.8,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "d0c766bb08de",
-      "group_id": "pilsner-urquell-pilsner",
-      "group_name": "Pilsner Urquell Pilsner",
-      "brewery": "Pilsner Urquell",
-      "store": "Nono Bier",
-      "title": "Cerveja Tcheca Pilsner Urquell 500ml - Pack 3 und",
-      "price": 61.8,
-      "volume_ml": 500,
-      "quantity": 3,
-      "price_per_liter": 41.2,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-tcheca/cerveja-pilsner-urquell-500ml-lata-pack-3-und",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_pilsner_urquell_500ml_lata_pack_3_und_62965_1_a9cdad2ab1a6e79911395a3f7b85e933.jpg",
-      "historical_min": 61.8,
-      "group_min_ppl": 41.2,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "89879adc6041",
-      "group_id": "paulaner-pils",
-      "group_name": "Paulaner Pils",
-      "brewery": "Paulaner",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Paulaner Pils 500ml",
-      "price": 20.95,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 41.9,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-paulaner-pils-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_paulaner_pils_500ml_1_20260805164853_d0179898553f.jpg",
-      "historical_min": 20.95,
-      "group_min_ppl": 41.9,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "d8ff213fe848",
-      "group_id": "paulaner-hefe-weissbier",
-      "group_name": "Paulaner Hefe-Weissbier",
-      "brewery": "Paulaner",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Paulaner Weissbier 500ml - Lata",
-      "price": 20.95,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 41.9,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-paulaner-weissbier-500ml-lata",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alema_paulaner_weissbier_500ml_lata_64087_1_9d48bf1acf7c958658082dfc4dcb4d92.jpg",
-      "historical_min": 20.95,
-      "group_min_ppl": 41.9,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "6d12541a290f",
-      "group_id": "paulaner-munchner-hell",
-      "group_name": "Paulaner Munchner Hell",
-      "brewery": "Paulaner",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Paulaner Munchner Hell 330ml",
-      "price": 13.85,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 41.97,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-paulaner-munchner-hell-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_paulaner_munchner_hell_330ml_1_20260805155230_1819003e216a.jpg",
-      "historical_min": 13.85,
-      "group_min_ppl": 41.97,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "f91e72fba0ca",
-      "group_id": "bitburger-premium-pils",
-      "group_name": "Bitburger Premium Pils",
-      "brewery": "Bitburger",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Bitburger Radler Naturtrüb 500ml",
-      "price": 21.5,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 43.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-bitburger-radler-naturtrueb-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alema_bitburger_radler_naturtrub_500ml_64109_1_cee861fa0b350280a7101bc2d066fcff.jpg",
-      "historical_min": 21.5,
-      "group_min_ppl": 43.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b521a5b7e08a",
@@ -624,13 +372,13 @@
       "price_per_liter": 43.38,
       "available": true,
       "url": "https://www.casaflora.com.br/products/cerveja-alema-paulaner-weissbier-barril-5l",
-      "image": "https://cdn.shopify.com/s/files/1/0689/4016/9386/files/710027.png?v=1796070561",
+      "image": "https://cdn.shopify.com/s/files/1/0689/4016/9386/files/710027.png?v=1796083237",
       "historical_min": 216.9,
       "group_min_ppl": 43.38,
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "4ccc2d59b203",
@@ -645,13 +393,13 @@
       "price_per_liter": 43.38,
       "available": true,
       "url": "https://www.casaflora.com.br/products/cerveja-alema-paulaner-munchner-hell-barril-5l",
-      "image": "https://cdn.shopify.com/s/files/1/0689/4016/9386/files/710026_444f8f60-4c6f-4fdd-a016-bf874a4483b5.png?v=1796069860",
+      "image": "https://cdn.shopify.com/s/files/1/0689/4016/9386/files/710026_ec27a9c8-f764-4bce-8c1d-29320818024d.png?v=1796083231",
       "historical_min": 216.9,
       "group_min_ppl": 43.38,
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "c688d582b1c5",
@@ -672,28 +420,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "14a5ff06bc45",
-      "group_id": "pilsner-urquell-pilsner",
-      "group_name": "Pilsner Urquell Pilsner",
-      "brewery": "Pilsner Urquell",
-      "store": "Nono Bier",
-      "title": "Cerveja Tcheca Pilsner Urquell 500ml",
-      "price": 23.0,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 46.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-pilsner-urquell-500ml-lata",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_pilsner_urquell_500ml_lata_62963_1_d9d3307f511c1e29ec078a2deea9b0bc.jpg",
-      "historical_min": 23.0,
-      "group_min_ppl": 46.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "c5a7b178903d",
@@ -714,7 +441,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "6bbfe7644b97",
@@ -735,7 +462,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "decbe42bc88f",
@@ -756,7 +483,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b39e0d1f792c",
@@ -777,7 +504,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "dbf9e56501aa",
@@ -798,7 +525,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "53f01f326a62",
@@ -819,7 +546,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "ee4c1e2e2c61",
@@ -840,7 +567,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "dfa75e49f1e7",
@@ -861,7 +588,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "0092deda9841",
@@ -882,7 +609,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f790eb6007fc",
@@ -903,7 +630,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "df22bb7a7e89",
@@ -924,7 +651,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b9a33d033cc0",
@@ -945,7 +672,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e57cdca7a32b",
@@ -966,7 +693,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e64c1f42f3b0",
@@ -987,7 +714,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "5a8e7ea7d4b2",
@@ -1008,7 +735,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "1b488f60f29f",
@@ -1023,13 +750,13 @@
       "price_per_liter": 79.8,
       "available": true,
       "url": "https://www.clubedomalte.com.br/produto/cerveja-paulaner-pils-lata-500ml-97216",
-      "image": "https://ClubeDoMalte.fbitsstatic.net/img/p/cerveja-paulaner-pils-lata-500ml-97216/264614-1.jpg?w=275&h=275&v=202611061154",
+      "image": "https://clubedomalte.fbitsstatic.net/img/p/cerveja-paulaner-pils-lata-500ml-97216/264614-1.jpg?w=275&h=275&v=202611061154",
       "historical_min": 39.9,
       "group_min_ppl": 79.8,
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "8350dcb7450b",
@@ -1050,7 +777,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "6035ed54b918",
@@ -1071,49 +798,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "67916c0f39bf",
-      "group_id": "de-halve-maan-brugse-zot-blond",
-      "group_name": "De Halve Maan Brugse Zot Blond",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Brugse Zot Blond 330ml",
-      "price": 28.95,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 87.73,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-brugse-zot-blond-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_brugse_zot_blond_330ml_1_20250801143017_c2689fa8d128.jpg",
-      "historical_min": 28.95,
-      "group_min_ppl": 87.73,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "9158ce0bab9b",
-      "group_id": "de-halve-maan-brugse-zot-dubbel",
-      "group_name": "De Halve Maan Brugse Zot Dubbel",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Brugse Zot Dubbel 330ml",
-      "price": 29.5,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 89.39,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-brugse-zot-dubbel-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_brugse_zot_dubbel_330ml_2_20250801143106_14441d455d76.jpg",
-      "historical_min": 29.5,
-      "group_min_ppl": 89.39,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3d4eb1f45eea",
@@ -1134,70 +819,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "1255b9e703b2",
-      "group_id": "schlenkerla-helles-lagerbier",
-      "group_name": "Schlenkerla Helles Lagerbier",
-      "brewery": "Schlenkerla",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Aecht Schlenkerla Helles Lager 500ml",
-      "price": 49.0,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 98.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-alema/cerveja-aecht-schlenkerla-helles-lager-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alema_aecht_schlenkerla_helles_lager_500ml_60870_1_1b9f22a660ec032adf538af5ecae3ef2.jpg",
-      "historical_min": 49.0,
-      "group_min_ppl": 98.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "ff9e3a323b0a",
-      "group_id": "duvel-belgian-golden-strong-ale",
-      "group_name": "Duvel Belgian Golden Strong Ale",
-      "brewery": "Duvel",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Duvel 330ml",
-      "price": 32.5,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 98.48,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-duvel-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_duvel_330ml_37535_1_0ac851de95bcfef4d6bb938a51b26a76.jpg",
-      "historical_min": 32.5,
-      "group_min_ppl": 98.48,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "d48969fe7e3b",
-      "group_id": "duvel-belgian-golden-strong-ale",
-      "group_name": "Duvel Belgian Golden Strong Ale",
-      "brewery": "Duvel",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Duvel 6,66 330ml",
-      "price": 32.5,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 98.48,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-duvel-6-66-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_duvel_6_66_330ml_62401_1_fc5b59901d9435769146505d314d8895.jpg",
-      "historical_min": 32.5,
-      "group_min_ppl": 98.48,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b479d56ebb60",
@@ -1218,7 +840,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "db441cac141b",
@@ -1239,7 +861,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3ca87c4aaa33",
@@ -1260,7 +882,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "315dee152c61",
@@ -1281,7 +903,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "1a34fe2e9ff0",
@@ -1302,7 +924,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "eb726656ff88",
@@ -1323,7 +945,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "2231a11f7c82",
@@ -1344,7 +966,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "657e8e563aab",
@@ -1365,7 +987,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "041d2097f422",
@@ -1386,7 +1008,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "7cc655a8143a",
@@ -1407,7 +1029,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "77070213cd2c",
@@ -1428,7 +1050,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f6cafce4c5ee",
@@ -1449,91 +1071,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "c3dcbb6e79c4",
-      "group_id": "schlenkerla-aecht-weichsel-rotbier",
-      "group_name": "Schlenkerla Aecht Weichsel Rotbier",
-      "brewery": "Schlenkerla",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Aecht Schlenkerla Weichsel Rotbier 500ml",
-      "price": 56.9,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 113.8,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-aecht-schlenkerla-weichsel-rotbier-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alem_aecht_schlenkerla_weichsel_rotbier_50_1_20251124113203_c832585a3b11.jpg",
-      "historical_min": 56.9,
-      "group_min_ppl": 113.8,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "8f2517d91f98",
-      "group_id": "schlenkerla-aecht-rauchbier-weizen",
-      "group_name": "Schlenkerla Aecht Rauchbier Weizen",
-      "brewery": "Schlenkerla",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Aecht Schlenkerla Rauchbier Weizen 500ml",
-      "price": 56.9,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 113.8,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-alema/cerveja-aecht-schlenkerla-rauchbier-weizen-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_aecht_schlenkerla_rauchbier_weizen_500ml_57061_1_f1242744e6c16e66a3a5b4a51c260c09.jpg",
-      "historical_min": 56.9,
-      "group_min_ppl": 113.8,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "90e7d6601394",
-      "group_id": "schlenkerla-aecht-rauchbier-marzen",
-      "group_name": "Schlenkerla Aecht Rauchbier Marzen",
-      "brewery": "Schlenkerla",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Aecht Schlenkerla Rauchbier Marzen 500ml",
-      "price": 56.9,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 113.8,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-alema/cerveja-aecht-schlenkerla-rauchbier-marzen-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_aecht_schlenkerla_rauchbier_marzen_500ml_48221_1_10eecea854e614b1a3f969aba52af0d2.jpg",
-      "historical_min": 56.9,
-      "group_min_ppl": 113.8,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "6d51402da294",
-      "group_id": "de-halve-maan-wild-2023",
-      "group_name": "De Halve Maan Wild 2023",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Wild 2023 330ml",
-      "price": 38.75,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 117.42,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-belga-straffe-hendrik-wild-2023-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_straffe_hendrik_wild_2023_330ml_64253_1_ed2f23547ef29591b6d4d4fbfbaa9af6.jpg",
-      "historical_min": 38.75,
-      "group_min_ppl": 117.42,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "36151b71868a",
@@ -1554,7 +1092,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "66580235b802",
@@ -1575,7 +1113,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "92a2bb4c86d5",
@@ -1596,7 +1134,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "aed105571bb6",
@@ -1617,7 +1155,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "12c44aebd0bf",
@@ -1638,7 +1176,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "98698671f58d",
@@ -1659,28 +1197,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "51ee6206a9b1",
-      "group_id": "de-halve-maan-straffe-hendrik-quadrupel",
-      "group_name": "De Halve Maan Straffe Hendrik Quadrupel",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Quadrupel 750ml",
-      "price": 97.0,
-      "volume_ml": 750,
-      "quantity": 1,
-      "price_per_liter": 129.33,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-straffe-hendrik-quadrupel-750ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_straffe_hendrik_quadrupel_750ml_62485_1_d25c6d1173dfaae68a8f5bc203dc6400.jpg",
-      "historical_min": 97.0,
-      "group_min_ppl": 129.33,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "36062f760c90",
@@ -1701,7 +1218,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "8d5f7cb1c2c0",
@@ -1722,7 +1239,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "7bbe61b095ee",
@@ -1743,7 +1260,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "095be98d1f3a",
@@ -1764,7 +1281,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "ccb6368ef5c9",
@@ -1785,28 +1302,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "14eb775b87c0",
-      "group_id": "duvel-tripel-hop",
-      "group_name": "Duvel Tripel Hop",
-      "brewery": "Duvel",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Duvel Tripel Hop Citra 330ml",
-      "price": 48.0,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 145.45,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-belga-duvel-tripel-hop-citra-330ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_duvel_tripel_hop_citra_330ml_1_20251029091617_60c3bb6d1a26.jpg",
-      "historical_min": 48.0,
-      "group_min_ppl": 145.45,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "a54d506a6286",
@@ -1827,7 +1323,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "475eebcd7923",
@@ -1848,28 +1344,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "23d9bd532d66",
-      "group_id": "schlenkerla-eiche-doppelbock",
-      "group_name": "Schlenkerla Eiche Doppelbock",
-      "brewery": "Schlenkerla",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Aecht Schlenkerla Eiche 500ml",
-      "price": 76.0,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 152.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-alema/cerveja-aecht-schlenkerla-eiche-500ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_aecht_schlenkerla_eiche_500ml_61124_1_10f3a0e6dfd23d6a44a7e78556e90f3c.jpg",
-      "historical_min": 76.0,
-      "group_min_ppl": 152.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b58a90d549ec",
@@ -1890,7 +1365,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "a3ee26cc5a37",
@@ -1911,49 +1386,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "5d4c6979eb68",
-      "group_id": "pilsner-urquell-pilsner",
-      "group_name": "Pilsner Urquell Pilsner",
-      "brewery": "Pilsner Urquell",
-      "store": "Nono Bier",
-      "title": "Cerveja Tcheca Pilsner Urquell 500ml - Kit",
-      "price": 80.0,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 160.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-tcheca-pilsner-urquell-500ml-kit",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_tcheca_pilsner_urquell_500ml_kit_1_20260324154008_04bf39e90188.jpg",
-      "historical_min": 80.0,
-      "group_min_ppl": 160.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "1138b09567ad",
-      "group_id": "de-halve-maan-wild-2025",
-      "group_name": "De Halve Maan Wild 2025",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Wild 2025 750ml",
-      "price": 120.0,
-      "volume_ml": 750,
-      "quantity": 1,
-      "price_per_liter": 160.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga-/cerveja-belga-straffe-hendrik-wild-2025-750ml-65081",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_straffe_hendrik_wild_2025_750ml_1_20260921143453_56ff2c2581fd.jpg",
-      "historical_min": 120.0,
-      "group_min_ppl": 160.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "c4dc34b8a826",
@@ -1974,7 +1407,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e24b7ebb1c2d",
@@ -1995,7 +1428,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "ee7fd84a2762",
@@ -2016,28 +1449,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "aff3a2a4c334",
-      "group_id": "rochefort-trappistes-6",
-      "group_name": "Rochefort Trappistes 6",
-      "brewery": "Rochefort",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Rochefort 6 330 ml",
-      "price": 59.0,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 178.79,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-rochefort-6-330-ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_rochefort_6_330_ml_44862_1_02cfb03f32942c1ac3148e830ab22816.jpg",
-      "historical_min": 59.0,
-      "group_min_ppl": 178.79,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3009322931e2",
@@ -2058,7 +1470,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "d72869adaa47",
@@ -2079,7 +1491,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b05f286d921b",
@@ -2100,7 +1512,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "ce47d37e0d57",
@@ -2121,28 +1533,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "61f0523c4379",
-      "group_id": "orval-trappist-ale",
-      "group_name": "Orval Trappist Ale",
-      "brewery": "Orval",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Orval 330 ml",
-      "price": 65.0,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 196.97,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-orval-330-ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_orval_330_ml_54131_1_adbdb61c7ab38f3b42fddd64668ec90d.jpg",
-      "historical_min": 65.0,
-      "group_min_ppl": 196.97,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "eee6b15a6c77",
@@ -2163,7 +1554,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "08bf0364845c",
@@ -2184,28 +1575,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "ce96c64f7d20",
-      "group_id": "rochefort-trappistes-8",
-      "group_name": "Rochefort Trappistes 8",
-      "brewery": "Rochefort",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Rochefort 8 330ml",
-      "price": 69.95,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 211.97,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-rochefort-8-330-ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_rochefort_8_330_ml_44863_1_dc95f195db295b2ad04fd821ebc6025f.jpg",
-      "historical_min": 69.95,
-      "group_min_ppl": 211.97,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f756c933a69a",
@@ -2226,7 +1596,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e4edaccdbfd5",
@@ -2247,7 +1617,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "28858eca9ee8",
@@ -2268,7 +1638,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f38622b1d34a",
@@ -2289,7 +1659,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e98fc5e31ff3",
@@ -2310,70 +1680,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "5117dfbd4987",
-      "group_id": "schlenkerla-aecht-rauchbier-marzen",
-      "group_name": "Schlenkerla Aecht Rauchbier Marzen",
-      "brewery": "Schlenkerla",
-      "store": "Nono Bier",
-      "title": "Cerveja Alemã Aecht Schlenkerla Rauchbier Marzen 500ml - Kit 1+1",
-      "price": 127.0,
-      "volume_ml": 500,
-      "quantity": 1,
-      "price_per_liter": 254.0,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-alema-aecht-schlenkerla-rauchbier-marzen-500ml-kit-1-1",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_alema_aecht_schlenkerla_rauchbier_marzen_500ml_kit_1_1_64111_1_bddea7716c23f51fde3d2f2f1825b552.jpg",
-      "historical_min": 127.0,
-      "group_min_ppl": 254.0,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "9c0bf0246b55",
-      "group_id": "de-halve-maan-brugse-zot-blond",
-      "group_name": "De Halve Maan Brugse Zot Blond",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Brugse Zot Blond 330ml - Kit",
-      "price": 87.0,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 263.64,
-      "available": true,
-      "url": "https://www.nonobier.com.br/presentes/kits-tradicionais/cerveja-brugse-zot-dubbel-330ml-kit",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_brugse_zot_dubbel_330ml_kit_62490_1_ac5b2f22ec9101094c443f2f83c801a1.jpg",
-      "historical_min": 87.0,
-      "group_min_ppl": 263.64,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "4befaf2e082d",
-      "group_id": "rochefort-trappistes-10",
-      "group_name": "Rochefort Trappistes 10",
-      "brewery": "Rochefort",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Rochefort 10 330 ml",
-      "price": 88.5,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 268.18,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-rochefort-10-330-ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_rochefort_10_330_ml_48471_1_bbafb54ccbd72a8f2853901302f8b628.jpg",
-      "historical_min": 88.5,
-      "group_min_ppl": 268.18,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3b1f1f14e71e",
@@ -2394,7 +1701,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e2814589d9ed",
@@ -2415,7 +1722,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f34001fb0d61",
@@ -2436,7 +1743,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e197aee6dbc1",
@@ -2457,7 +1764,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "76245ffccc61",
@@ -2478,49 +1785,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "8e616df94e54",
-      "group_id": "de-halve-maan-heritage-2021-oak-aged",
-      "group_name": "De Halve Maan Heritage 2021 Oak Aged",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Heritage 2021 Oak Aged 750ml",
-      "price": 280.0,
-      "volume_ml": 750,
-      "quantity": 1,
-      "price_per_liter": 373.33,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-belga-straffe-hendrik-heritage-2021-oak-aged-750ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_straffe_hendrik_heritage_2021_oak_aged_750ml_63769_1_65d9f693c369acfdd7586e69967896fd.jpg",
-      "historical_min": 280.0,
-      "group_min_ppl": 373.33,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "9befb322d4b7",
-      "group_id": "de-halve-maan-straffe-hendrik-tripel",
-      "group_name": "De Halve Maan Straffe Hendrik Tripel",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Heritage 2019 Oak Aged 750ml",
-      "price": 295.0,
-      "volume_ml": 750,
-      "quantity": 1,
-      "price_per_liter": 393.33,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cervejas-por-pais/cerveja-belga/cerveja-straffe-hendrik-heritage-2019-oak-aged-750ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_straffe_hendrik_heritage_2019_oak_aged_750ml_62566_1_4a03c7bf9733ce34f3d4ac6bee6271c0.jpg",
-      "historical_min": 295.0,
-      "group_min_ppl": 393.33,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "e210ac1895d1",
@@ -2541,49 +1806,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "37af79a6bacf",
-      "group_id": "de-halve-maan-heritage-2023-oak-aged",
-      "group_name": "De Halve Maan Heritage 2023 Oak Aged",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Heritage 2023 Oak Aged 750ml",
-      "price": 340.0,
-      "volume_ml": 750,
-      "quantity": 1,
-      "price_per_liter": 453.33,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-belga-straffe-hendrik-heritage-2023-oak-aged-750ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_straffe_hendrik_heritage_2023_oak_aged_750ml_64313_1_f39b29fd46a6b210401150dd0382aa66.jpg",
-      "historical_min": 340.0,
-      "group_min_ppl": 453.33,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "37de4fa17e1a",
-      "group_id": "de-halve-maan-heritage-2022-oak-aged",
-      "group_name": "De Halve Maan Heritage 2022 Oak Aged",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik Heritage 2022 Oak Aged 750ml",
-      "price": 350.0,
-      "volume_ml": 750,
-      "quantity": 1,
-      "price_per_liter": 466.67,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-straffe-hendrik-heritage-2022-oak-aged-750ml",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_straffe_hendrik_heritage_2022_oak_aged_750ml_62481_1_d04adf8a75b7d95ac4fb72640ac16803.jpg",
-      "historical_min": 350.0,
-      "group_min_ppl": 466.67,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "9ad1600c30b1",
@@ -2604,49 +1827,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "f73d9000eacf",
-      "group_id": "de-halve-maan-4-1",
-      "group_name": "De Halve Maan 4 1 -",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Brugse Zot 4+1 330ml - Kit",
-      "price": 220.0,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 666.67,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-belga-brugse-zot-4-1-330ml-kit",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_brugse_zot_41_330ml_kit_1_20250801141921_3c0cfe339822.jpg",
-      "historical_min": 220.0,
-      "group_min_ppl": 666.67,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "f322c2bef3ef",
-      "group_id": "de-halve-maan-4-1",
-      "group_name": "De Halve Maan 4 1 -",
-      "brewery": "De Halve Maan",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Straffe Hendrik 4+1 330ml - Kit",
-      "price": 220.0,
-      "volume_ml": 330,
-      "quantity": 1,
-      "price_per_liter": 666.67,
-      "available": true,
-      "url": "https://www.nonobier.com.br/cerveja-belga-straffe-hendrik-4-1-330-ml-kit",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_straffe_hendrik_4_1_330_ml_kit_63909_1_260c20e26e4f79df29f68e62eaf7bc57.jpg",
-      "historical_min": 220.0,
-      "group_min_ppl": 666.67,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "dadba7718d84",
@@ -2667,28 +1848,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
-    },
-    {
-      "id": "c5ff9485d78e",
-      "group_id": "orval-trappist-ale",
-      "group_name": "Orval Trappist Ale",
-      "brewery": "Orval",
-      "store": "Nono Bier",
-      "title": "Cerveja Belga Orval - Kit",
-      "price": 138.1,
-      "volume_ml": null,
-      "quantity": 1,
-      "price_per_liter": null,
-      "available": true,
-      "url": "https://www.nonobier.com.br/presentes/kits/cerveja-belga-orval-kit",
-      "image": "https://images.tcdn.com.br/img/img_prod/1053976/180_cerveja_belga_orval_kit_64697_1_efdb0a51af4f5593b0ad3497b62fc3d2.jpg",
-      "historical_min": 138.1,
-      "group_min_ppl": null,
-      "previous_group_min_ppl": null,
-      "drop_percent": 0.0,
-      "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f2105df747ab",
@@ -2709,7 +1869,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "7516cad18974",
@@ -2730,7 +1890,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b9285f077b6a",
@@ -2751,7 +1911,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f1e30afcd676",
@@ -2772,7 +1932,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "1b5340ec6d88",
@@ -2793,7 +1953,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "95b81754bc9f",
@@ -2814,7 +1974,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "687967a132fa",
@@ -2835,7 +1995,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "6653198cad32",
@@ -2856,7 +2016,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "9e98f236feb7",
@@ -2877,7 +2037,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "d53d7e50e4cf",
@@ -2898,7 +2058,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b1c5157ff1a6",
@@ -2919,7 +2079,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "496f14e46a5b",
@@ -2940,7 +2100,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "4750042b8943",
@@ -2961,7 +2121,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "6c17d421b9ea",
@@ -2982,7 +2142,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "54b0df337b8a",
@@ -3003,7 +2163,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "d233ec1cf3bc",
@@ -3024,7 +2184,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "012c748e7874",
@@ -3045,7 +2205,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "d37cc3f38c08",
@@ -3066,7 +2226,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "fdb304ef34d0",
@@ -3087,7 +2247,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "383e7a3f9d31",
@@ -3108,7 +2268,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "5e75e9fc574f",
@@ -3129,7 +2289,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "5d85eb1025f8",
@@ -3150,7 +2310,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "00d27ffea65f",
@@ -3171,7 +2331,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "597ff746a4d3",
@@ -3192,7 +2352,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "b2d53f7fb461",
@@ -3213,7 +2373,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "f7e1d16e52fd",
@@ -3234,7 +2394,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "5103d11a71cc",
@@ -3255,7 +2415,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "7a1baa6c37b6",
@@ -3276,7 +2436,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3a03bec9adb5",
@@ -3297,7 +2457,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "191336ddfca0",
@@ -3318,7 +2478,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "d95140bd24e0",
@@ -3339,7 +2499,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "998bd423e82d",
@@ -3360,7 +2520,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "02eef4d95e16",
@@ -3381,7 +2541,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "db36815d1161",
@@ -3402,7 +2562,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "472f19237823",
@@ -3423,7 +2583,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "c48b3d5ca2dc",
@@ -3444,7 +2604,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "d3c6c0f21233",
@@ -3465,7 +2625,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "9a55d0d54d8c",
@@ -3486,7 +2646,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "77c21c4ad332",
@@ -3507,7 +2667,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "761d549e45ce",
@@ -3528,7 +2688,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "a723fc6bd49a",
@@ -3549,7 +2709,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "7e0349b2ffda",
@@ -3570,7 +2730,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "fa70234e3860",
@@ -3591,7 +2751,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "7159f814854b",
@@ -3612,7 +2772,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "6267ba8932d9",
@@ -3633,7 +2793,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "a1dc734f96a7",
@@ -3654,7 +2814,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "35192d99aa00",
@@ -3675,7 +2835,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "81378d79a92c",
@@ -3696,7 +2856,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     },
     {
       "id": "3e5acb31f5fb",
@@ -3717,7 +2877,7 @@
       "previous_group_min_ppl": null,
       "drop_percent": 0.0,
       "is_price_drop": false,
-      "updated_at": "2026-11-30T20:00:48-03:00"
+      "updated_at": "2026-11-30T21:00:50-03:00"
     }
   ]
 }
