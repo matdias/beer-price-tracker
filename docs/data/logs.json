@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-01T10:00:50-03:00",
+  "generated_at": "2026-12-01T11:01:24-03:00",
   "stores": [
     {
       "store": "Casa Flora",
       "status": "ok",
       "items_found": 12,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     },
     {
       "store": "Casa Santa Luzia",
       "status": "ok",
       "items_found": 36,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     },
     {
       "store": "Família Scopel",
       "status": "ok",
       "items_found": 12,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     },
     {
       "store": "Piquiri Brewshop",
       "status": "ok",
       "items_found": 20,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     },
     {
       "store": "Clube do Malte",
       "status": "ok",
       "items_found": 2,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     },
     {
       "store": "Costi Bebidas",
       "status": "ok",
       "items_found": 54,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     },
     {
       "store": "Nono Bier",
       "status": "ok",
       "items_found": 38,
       "errors": [],
-      "checked_at": "2026-12-01T10:00:50-03:00"
+      "checked_at": "2026-12-01T11:01:24-03:00"
     }
   ]
 }
